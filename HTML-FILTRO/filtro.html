@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filtro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/HTML-FILTRO/filtro.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="/homepage.html" class="logo">
+                <img src="/IMMAGINI/logo.png" alt="Logo">
+            </a>
+
+            <div class="nav-barra">
+                <div class="search-bar">
+                    <img src="/IMMAGINI/search.png" alt="Search">
+                    <input type="text" placeholder="Cerca un gioco..." class="search-input">
+
+                    <div class="search-dropdown">
+                        <a href="/HTML-GIOCO/fatal-frame.html">Fatal Frame / Project Zero</a>
+                        <a href="/HTML-GIOCO/silent-hill.html">Silent Hill 2</a>
+                        <a href="/HTML-GIOCO/outlast.html">Outlast II</a>
+                        <a href="/HTML-GIOCO/repo.html">R.E.P.O.</a>
+                        <a href="/HTML-GIOCO/fears-to-fathom.html">Fears to Fathom</a>
+                        <a href="/HTML-GIOCO/FNAF3.html">Five Nights at Freddy's 3</a>
+                    </div>
+                </div>
+
+                <ul class="nav-icons">
+                    <li><a href="/HTML-ARCHIVIO/archivio.html"><img src="/IMMAGINI/archivio.png" alt="Archivio"></a>
+                    </li>
+                    <li><a href="/HTML-FILTRO/filtro.html"><img src="/IMMAGINI/filtro.png" alt="Filtro"></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="filtro-sezione">
+            <!-- Radio button nascosti (PC selezionato di default) -->
+            <input type="radio" name="piattaforma" id="cat-pc" class="filtro-radio" checked>
+            <input type="radio" name="piattaforma" id="cat-ps" class="filtro-radio">
+            <input type="radio" name="piattaforma" id="cat-xbox" class="filtro-radio">
+            <input type="radio" name="piattaforma" id="cat-nintendo" class="filtro-radio">
+
+            <!-- Pillola stile Instant Gaming con icona + testo -->
+            <div class="piattaforme-pill">
+                <label for="cat-pc" class="piattaforma-tab">
+                    <img src="/ICONE/PC.png" alt="PC" class="piattaforma-icona">
+                    <span>PC</span>
+                </label>
+
+                <label for="cat-ps" class="piattaforma-tab">
+                    <img src="/ICONE/PLAYSTATION.png" alt="PlayStation" class="piattaforma-icona">
+                    <span>PlayStation</span>
+                </label>
+
+                <label for="cat-xbox" class="piattaforma-tab">
+                    <img src="/ICONE/XBOX.png" alt="XBOX" class="piattaforma-icona">
+                    <span>XBOX</span>
+                </label>
+
+                <label for="cat-nintendo" class="piattaforma-tab">
+                    <img src="/ICONE/NINTENDO.png" alt="Nintendo" class="piattaforma-icona">
+                    <span>Nintendo</span>
+                </label>
+            </div>
+
+            <!-- PANNELLO PC -->
+            <div class="pannello-categoria pannello-pc">
+                <div class="descrizione-categoria">
+                    <h1 class="categoria-titolo">PC</h1>
+                    <p class="categoria-testo">Una selezione dei migliori titoli horror disponibili su PC, tra indie
+                        atmosferici e survival iconici.</p>
+                </div>
+
+                <div class="giochi-griglia">
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/FNAF3.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/FNAF3.jpg" alt="Five Nights
+at Freddy's 3" class="gioco-img">
+                            <span class="gioco-nome">Five Nights at Freddy's 3</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/doki-doki-literature-club.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/DDLC.jpg" alt="doki doki literature club" class="gioco-img">
+                            <span class="gioco-nome">Doki Doki Literature Club Plus!</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Lethal Company.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/LETHAL-COMPANY.jpg" alt="Lethal Company" class="gioco-img">
+                            <span class="gioco-nome">Lethal Company</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Inscryption.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/INSCRYPTION.jpg" alt="Inscryption" class="gioco-img">
+                            <span class="gioco-nome">Inscryption</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/outlast.html" class="gioco-link">
+                            <img src="/IMMAGINI/OUTLAST/OUTLAST-SFONDO.png" alt="Outlast II" class="gioco-img">
+                            <span class="gioco-nome">Outlast II</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/repo.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/REPO.jpg" alt="R.E.P.O." class="gioco-img">
+                            <span class="gioco-nome">R.E.P.O.</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/sons-of-the-forest.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/SONS-OF-THE-FOREST.jpg" alt="Sons of the Forest"
+                                class="gioco-img">
+                            <span class="gioco-nome">Sons of the Forest</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/The-Mortuary-Assistant.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/MORTUARY-ASSISTANT.jpg" alt="The Mortuary Assistant"
+                                class="gioco-img">
+                            <span class="gioco-nome">The Mortuary Assistant</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Mad Father.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/MAD-FATHER.jpg" alt="Mad Father" class="gioco-img">
+                            <span class="gioco-nome">Mad Father</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Poppy Playtime.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/POPPY-PLAYTIME.jpg" alt="Poppy Playtime" class="gioco-img">
+                            <span class="gioco-nome">Poppy Playtime</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Machine Party.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/MACHINE-PARTY.jpg" alt="MACHINE PARTY" class="gioco-img">
+                            <span class="gioco-nome">Machine Party</span>
+                        </a>
+                    </div>
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Remothered: Red Nun's Legacy.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/REMOTHERED.jpg" alt="Remothered: Red Nun's Legacy"
+                                class="gioco-img">
+                            <span class="gioco-nome">Remothered: Red Nun's Legacy</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANNELLO PLAYSTATION -->
+            <div class="pannello-categoria pannello-ps">
+                <div class="descrizione-categoria">
+                    <h1 class="categoria-titolo">PLAYSTATION</h1>
+                    <p class="categoria-testo">Giochi horror disponibili su PlayStation, tra tensione psicologica e
+                        sopravvivenza.</p>
+                </div>
+
+                <div class="giochi-griglia">
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/dead-by-daylight.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/DBD.webp" alt="Dead by Daylight" class="gioco-img">
+                            <span class="gioco-nome">Dead by Daylight</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/outlast.html" class="gioco-link">
+                            <img src="/IMMAGINI/OUTLAST/OUTLAST-SFONDO.png" alt="Outlast II" class="gioco-img">
+                            <span class="gioco-nome">Outlast II</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Poppy Playtime.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/POPPY-PLAYTIME.jpg" alt="Poppy Playtime" class="gioco-img">
+                            <span class="gioco-nome">Poppy Playtime</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Bendy and the Ink Machine.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/BENDY.jpg" alt="Bendy and the Ink Machine" class="gioco-img">
+                            <span class="gioco-nome">Bendy and the Ink Machine</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Amanda the Adventurer.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/AMANDA.jpg" alt="Amanda the Adventurer" class="gioco-img">
+                            <span class="gioco-nome">Amanda the Adventurer</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Inscryption.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/INSCRYPTION.jpg" alt="Inscryption" class="gioco-img">
+                            <span class="gioco-nome">Inscryption</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/MADiSON.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/MADISON.jpg" alt="MADiSON" class="gioco-img">
+                            <span class="gioco-nome">MADiSON</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Slay the Princess.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SLAY-THE-PRINCESS.jpg" alt="Slay the Princess" class="gioco-img">
+                            <span class="gioco-nome">Slay the Princess — The Pristine Cut</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Sally Face.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SALLY-FACE.jpg" alt="Sally Face" class="gioco-img">
+                            <span class="gioco-nome">Sally Face</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/silent-hill.html" class="gioco-link">
+                            <img src="/IMMAGINI/SILENT-HILL/SILENT-HILL-SFONDO.png" alt="Silent Hill" class="gioco-img">
+                            <span class="gioco-nome">Silent Hill 2</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Signalis.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/SIGNALIS.jpg" alt="Signalis" class="gioco-img">
+                            <span class="gioco-nome">Signalis</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/SOMA.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SOMA.jpg" alt="SOMA" class="gioco-img">
+                            <span class="gioco-nome">SOMA</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANNELLO XBOX -->
+            <div class="pannello-categoria pannello-xbox">
+                <div class="descrizione-categoria">
+                    <h1 class="categoria-titolo">XBOX</h1>
+                    <p class="categoria-testo">Esperienze horror selezionate per console Xbox.</p>
+                </div>
+
+                <div class="giochi-griglia">
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/phasmophobia.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/PHASMOPHOBIA.jpg" alt="Phasmophobia" class="gioco-img">
+                            <span class="gioco-nome">Phasmophobia</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/FNAF3.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/FNAF3.jpg" alt="FNAF3" class="gioco-img">
+                            <span class="gioco-nome">Five Nights at Freddy's 3</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/dark deception.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/DARK-DECEPTION.jpg" alt="Dark Deception" class="gioco-img">
+                            <span class="gioco-nome">Dark Deception</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/POPPY PLAYTIME.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/POPPY-PLAYTIME.jpg" alt="Poppy Playtime" class="gioco-img">
+                            <span class="gioco-nome">Poppy Playtime</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/HELLO NEIGHBOR.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/HELLO-NEIGHBOR.jpg" alt="Hello Neighbor 2" class="gioco-img">
+                            <span class="gioco-nome">Hello Neighbor 2</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Amanda the Adventurer.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/AMANDA.jpg" alt="Amanda the Adventurer" class="gioco-img">
+                            <span class="gioco-nome">Amanda the Adventurer</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/SOMA.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SOMA.jpg" alt="SOMA" class="gioco-img">
+                            <span class="gioco-nome">SOMA</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/The-Mortuary-Assistant.html" class="gioco-link">
+                            <img src="/IMMAGINI//GENERI/MORTUARY-ASSISTANT.jpg" alt="The Mortuary Assistant"
+                                class="gioco-img">
+                            <span class="gioco-nome">The Mortuary Assistant</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/signalis.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/SIGNALIS.jpg" alt="Signalis" class="gioco-img">
+                            <span class="gioco-nome">SIGNALIS</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Resident Evil 4.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/RE4.jpg" alt="Resident Evil 4" class="gioco-img">
+                            <span class="gioco-nome">Resident Evil 4</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Doki Doki Literature Club.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/DDLC.jpg" alt="Doki Doki Literature Club Plus!"
+                                class="gioco-img">
+                            <span class="gioco-nome">Doki Doki Literature Club Plus!</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/OMORI.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/OMORI.jpg" alt="OMORI" class="gioco-img">
+                            <span class="gioco-nome">Omori</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANNELLO NINTENDO -->
+            <div class="pannello-categoria pannello-nintendo">
+                <div class="descrizione-categoria">
+                    <h1 class="categoria-titolo">NINTENDO</h1>
+                    <p class="categoria-testo">Giochi horror e visual novel inquietanti disponibili su Nintendo.</p>
+                </div>
+
+                <div class="giochi-griglia">
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Doki Doki Literature Club.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/DDLC.jpg" alt="Doki Doki Literature Club Plus!"
+                                class="gioco-img">
+                            <span class="gioco-nome">Doki Doki Literature Club Plus!</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/INSCRYPTION.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/INSCRYPTION.jpg" alt="INSCRYPTION" class="gioco-img">
+                            <span class="gioco-nome">Inscryption</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/poppy-playtime.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/POPPY-PLAYTIME.jpg" alt="Poppy Playtime" class="gioco-img">
+                            <span class="gioco-nome">Poppy Playtime</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/DARK DECEPTION.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/DARK-DECEPTION.jpg" alt="Dark Deception" class="gioco-img">
+                            <span class="gioco-nome">Dark Deception</span>
+                        </a>
+                    </div>
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/MADiSON.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/MADiSON.jpg" alt="Madison" class="gioco-img">
+                            <span class="gioco-nome">Madison</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/OMORI.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/OMORI.jpg" alt="OMORI" class="gioco-img">
+                            <span class="gioco-nome">Omori</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/outlast.html" class="gioco-link">
+                            <img src="/IMMAGINI/OUTLAST/OUTLAST-SFONDO.png" alt="Outlast II" class="gioco-img">
+                            <span class="gioco-nome">Outlast II</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Sally Face.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SALLY-FACE.jpg" alt="Sally Face" class="gioco-img">
+                            <span class="gioco-nome">Sally Face</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/Dead by Daylight.html" class="gioco-link">
+                            <img src="/IMMAGINI/FILTRO/DBD.webp" alt="Dead by Daylight" class="gioco-img">
+                            <span class="gioco-nome">Dead by Daylight</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/SOMA.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/SOMA.jpg" alt="SOMA" class="gioco-img">
+                            <span class="gioco-nome">SOMA</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/AOONI.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/AOONI.jpg" alt="Aooni" class="gioco-img">
+                            <span class="gioco-nome">AOONI</span>
+                        </a>
+                    </div>
+
+                    <div class="gioco-card">
+                        <a href="/HTML-GIOCO/BENDY.html" class="gioco-link">
+                            <img src="/IMMAGINI/GENERI/BENDY.jpg" alt="Bendy and the Ink Machine" class="gioco-img">
+                            <span class="gioco-nome">Bendy and the Ink Machine</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenuto">
+            <p class="footer-testo">© 2026 - Archivio Videogiochi Horror</p>
+        </div>
+    </footer>
+</body>
+
+</html>
